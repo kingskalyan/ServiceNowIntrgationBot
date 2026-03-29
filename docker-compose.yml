@@ -8,7 +8,5 @@ services:
     env_file:
       - .env
     volumes:
-      - bot_data:/app
-      
-volumes:
-  bot_data:
+      # Map the local database file into the container so history is never lost when container restarts
+      - ./bot_memory.db:/app/bot_memory.db
