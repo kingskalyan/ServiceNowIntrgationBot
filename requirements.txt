@@ -1,0 +1,9 @@
+python-telegram-bot[job-queue]
+groq
+pydantic
+pydantic-settings
+structlog
+python-dotenv
+sqlalchemy
+pymysql
+requests

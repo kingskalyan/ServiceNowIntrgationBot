@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  servicenow_bot:
+    build: .
+    container_name: servicenow_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - bot_data:/app
+      
+volumes:
+  bot_data:
